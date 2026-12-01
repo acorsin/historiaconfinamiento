@@ -245,7 +245,7 @@ mark { background: var(--mustard); color: #2a1a00; padding: 0 .1em; border-radiu
 .ptext { max-width: var(--measure); margin: 0 auto 2rem; background: var(--sheet); padding: 1.2rem 1.4rem; border-radius: 6px; font-size: 1.05rem; }
 .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr)); gap: .8rem; padding-bottom: 2rem; }
 .thumbs button { border: 0; background: none; padding: 0; cursor: pointer; display: grid; gap: .2rem; font-family: var(--f-ui); font-size: .8rem; color: var(--ink-soft); }
-.thumbs button .th { aspect-ratio: 120 / 162; background-image: url("img/miniaturas.webp"); background-repeat: no-repeat; box-shadow: var(--shadow); border-radius: 2px; }
+.thumbs button .th { aspect-ratio: 120 / 162; background-image: url("miniaturas.webp"); background-repeat: no-repeat; box-shadow: var(--shadow); border-radius: 2px; }
 .thumbs button.cur .th { outline: 3px solid var(--brick); }
 
 /* ---------- textos largos / notas ---------- */

@@ -72,7 +72,7 @@
         <h1><span class="hand">Historia ilustrada</span>del confinamiento</h1>
         <p class="by">${esc(C.meta.author)} · ilustraciones de ${esc(C.meta.illustrator)}</p>
         <p class="question">¿Se apagaron las ciudades al tiempo que nos recogíamos en nuestras casas?</p>
-        <p class="intro">Esta web es la edición digital interactiva del libro <em>Historia ilustrada del confinamiento</em>. La web se apoya en las ilustraciones, mapas y voces recogidas en el libro para contar cómo vecinas, asociaciones, parroquias y Servicios Sociales de seis barrios de Madrid se organizaron para cuidarse durante los primeros meses de la pandemia. Puedes leerlo página a página o recorrerlo a través de sus barrios, viñetas, temas y mapas.</p>
+        <p class="intro">Esta web es la edición digital interactiva del libro <em>Historia ilustrada del confinamiento</em>, resultado de una investigación en antropología social y epidemiología urbana sobre las respuestas comunitarias a la pandemia en seis barrios de Madrid. La web se apoya en las ilustraciones, mapas y voces recogidas en el libro para contar cómo vecinas, asociaciones, parroquias y Servicios Sociales se organizaron a lo largo y ancho de la ciudad para cuidarse durante los meses del confinamiento. Desde aquí puedes leer el libro página a página o recorrerlo a través de sus barrios, viñetas, temas y mapas.</p>
         <div class="cta"><a class="btn" href="#leer-10">Empezar a leer</a><a class="btn ghost" href="#mapas">Explorar el mapa</a></div>
       </div>
       <figure><img src="arte/cubierta.webp" width="1100" height="1488" alt="Cubierta del libro: balcones de un edificio de Madrid con vecinas y vecinos asomados durante el confinamiento."></figure>
